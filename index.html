@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Study tool for NJROTC Seaman (E-3) advancement: General Orders, Chain of Command, and Colors procedures.">
+  <title>NJROTC E-3 Study</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a3161'/%3E%3Cpath d='M18 52V12' stroke='%23c5a572' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M21 15h28l-6 9 6 9H21z' fill='%23c5a572'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M3 10.8 12 3.5l9 7.3"/>
+      <path d="M5.5 9.5V20h13V9.5"/>
+      <path d="M9.5 20v-5.5h5V20"/>
+    </symbol>
+    <symbol id="i-orders" viewBox="0 0 24 24">
+      <path d="M8 6h13M8 12h13M8 18h13"/>
+      <circle cx="3.5" cy="6" r="1.1" fill="currentColor" stroke="none"/>
+      <circle cx="3.5" cy="12" r="1.1" fill="currentColor" stroke="none"/>
+      <circle cx="3.5" cy="18" r="1.1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-chain" viewBox="0 0 24 24">
+      <circle cx="12" cy="4.5" r="2.3"/>
+      <circle cx="5" cy="19.5" r="2.3"/>
+      <circle cx="19" cy="19.5" r="2.3"/>
+      <path d="M12 6.8v4.4M12 11.2l-5.6 6M12 11.2l5.6 6"/>
+    </symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24">
+      <path d="M5 21V4"/>
+      <path d="M5 5h12.5l-2.6 4 2.6 4H5"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="m8.2 12.4 2.6 2.6 5-5.2"/>
+    </symbol>
+    <symbol id="i-error" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7.6v5.6"/>
+      <circle cx="12" cy="16.6" r="0.9" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M20 12a8 8 0 1 1-2.3-5.6"/>
+      <path d="M20 4v5h-5"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m9 5 7 7-7 7"/>
+    </symbol>
+  </svg>
+
+  <div class="app">
+    <main class="content" id="main">
+      <section class="screen" id="screen-home" aria-labelledby="home-title">
+        <h1 class="screen-title" id="home-title">NJROTC E-3 Study</h1>
+        <p class="lead">Prepare for Seaman (E-3) advancement.</p>
+        <ul class="lead-list">
+          <li>Type the General Orders from memory</li>
+          <li>Learn the current Chain of Command</li>
+          <li>Master Colors and Half-Mast procedures</li>
+        </ul>
+
+        <div class="card card-primary tips-card">
+          <h2 class="card-title">Tips for E-3</h2>
+          <ul class="tips-list">
+            <li>General Orders must be recited word-for-word.</li>
+            <li>Know the full name and title of every person in the Chain of Command.</li>
+            <li>Practice saluting while raising/lowering the Colors.</li>
+            <li>Half-Mast: always raise to the peak first, then lower to half.</li>
+          </ul>
+        </div>
+
+        <h2 class="topic-heading">Start studying</h2>
+        <div class="topic-grid">
+          <button type="button" class="topic-card" data-goto="orders">
+            <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-orders"></use></svg></span>
+            <span class="topic-text">
+              <span class="topic-title">General Orders</span>
+              <span class="topic-desc">Type all six orders from memory.</span>
+            </span>
+            <svg class="icon topic-chevron" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </button>
+          <button type="button" class="topic-card" data-goto="chain">
+            <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chain"></use></svg></span>
+            <span class="topic-text">
+              <span class="topic-title">Chain of Command</span>
+              <span class="topic-desc">Name the current holder of each position.</span>
+            </span>
+            <svg class="icon topic-chevron" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </button>
+          <button type="button" class="topic-card" data-goto="colors">
+            <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flag"></use></svg></span>
+            <span class="topic-text">
+              <span class="topic-title">Colors</span>
+              <span class="topic-desc">Practice Raise, Lower, and Half-Mast steps.</span>
+            </span>
+            <svg class="icon topic-chevron" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"></use></svg>
+          </button>
+        </div>
+
+        <p class="fine-print">Study-only web version. It has no lock or schedule features.</p>
+      </section>
+
+      <section class="screen" id="screen-orders" aria-labelledby="orders-title" hidden>
+        <h1 class="screen-title" id="orders-title">General Order #1</h1>
+        <p class="prompt">Type the complete order exactly (punctuation is flexible):</p>
+        <textarea class="text-area" id="orders-input" rows="6" placeholder="Type the order here…" aria-label="Type the complete order" autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
+        <div class="button-row">
+          <button type="button" class="btn btn-primary" id="orders-check">Check Answer</button>
+          <button type="button" class="btn btn-outline" id="orders-next">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-refresh"></use></svg>
+            Next Order
+          </button>
+        </div>
+        <div class="feedback" id="orders-feedback" role="status" aria-live="polite"></div>
+        <h2 class="section-heading">All General Orders (reference)</h2>
+        <ol class="reference-list" id="orders-reference"></ol>
+      </section>
+
+      <section class="screen" id="screen-chain" aria-labelledby="chain-title" hidden>
+        <h1 class="screen-title" id="chain-title">Chain of Command</h1>
+        <div class="card card-primary" id="chain-question">
+          <h2 class="question-position" id="chain-position">President</h2>
+          <p class="question-abbr" id="chain-abbr">(POTUS, Commander in Chief)</p>
+          <p class="question-prompt" id="chain-prompt">Who currently holds this position?</p>
+        </div>
+        <div class="field">
+          <label for="chain-input">Full name / title</label>
+          <input class="text-input" id="chain-input" type="text" placeholder="Type the name" autocomplete="off" autocapitalize="words" autocorrect="off" spellcheck="false">
+          <p class="hint">Titles like “The Honorable” or “General” are optional. Last name alone works too.</p>
+        </div>
+        <div class="button-row">
+          <button type="button" class="btn btn-primary" id="chain-check">Check</button>
+          <button type="button" class="btn btn-outline" id="chain-next">Next</button>
+        </div>
+        <div class="feedback" id="chain-feedback" role="status" aria-live="polite"></div>
+        <h2 class="section-heading">Full Chain (reference)</h2>
+        <ul class="reference-list" id="chain-reference"></ul>
+      </section>
+
+      <section class="screen" id="screen-colors" aria-labelledby="colors-title" hidden>
+        <h1 class="screen-title" id="colors-title">Raise / Lower the Colors &amp; Half-Mast</h1>
+        <div class="tabs" role="tablist" aria-label="Colors procedure">
+          <button type="button" class="tab" id="tab-raise" role="tab" aria-selected="true" aria-controls="colors-options">Raise &amp; Lower</button>
+          <button type="button" class="tab" id="tab-half" role="tab" aria-selected="false" aria-controls="colors-options">Half-Mast</button>
+        </div>
+        <div class="card card-primary">
+          <p class="question" id="colors-question">What is step 1?</p>
+        </div>
+        <div class="option-list" id="colors-options" role="group" aria-label="Answer choices"></div>
+        <div class="button-row">
+          <button type="button" class="btn btn-primary" id="colors-check" disabled>Check</button>
+          <button type="button" class="btn btn-outline" id="colors-next">Next Step</button>
+        </div>
+        <p class="feedback-text" id="colors-feedback" role="status" aria-live="polite"></p>
+        <h2 class="section-heading">Full Procedure (reference)</h2>
+        <ol class="reference-list" id="colors-reference"></ol>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Sections">
+      <button type="button" class="nav-btn" data-screen="home" aria-current="page">
+        <span class="nav-pill"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"></use></svg></span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button type="button" class="nav-btn" data-screen="orders">
+        <span class="nav-pill"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-orders"></use></svg></span>
+        <span class="nav-label">Orders</span>
+      </button>
+      <button type="button" class="nav-btn" data-screen="chain">
+        <span class="nav-pill"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chain"></use></svg></span>
+        <span class="nav-label">Chain</span>
+      </button>
+      <button type="button" class="nav-btn" data-screen="colors">
+        <span class="nav-pill"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flag"></use></svg></span>
+        <span class="nav-label">Colors</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
