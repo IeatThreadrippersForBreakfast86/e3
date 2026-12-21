@@ -132,7 +132,7 @@ const StudyData = {
 function normalize(input) {
   return String(input)
     .toLowerCase()
-    .replace(/[.,;:\"'!?]/g, "")
+    .replace(/[.,;:"'!?]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
