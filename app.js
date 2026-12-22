@@ -179,20 +179,6 @@ const StudyData = {
       "To properly fold the flag, begin by holding it waist-high with another person so that its surface is parallel to the ground.",
       "When the flag is completely folded, only a triangular blue field of stars should be visible."
     ],
-    generalOrders: [
-      {
-        number: 1,
-        text: "Take charge of this post and all government property in view."
-      },
-      {
-        number: 2,
-        text: "Walk my post in a military manner, keeping always on the alert, and observing everything that takes place within sight or hearing."
-      },
-      {
-        number: 3,
-        text: "Report all violations of orders I am instructed to enforce."
-      }
-    ],
     chainOfCommand: [
       {
         title: "President",
@@ -263,11 +249,10 @@ const StudyData = {
   }
 };
 
+StudyData.e2.generalOrders = StudyData.generalOrders.slice(0, 3);
+
 const StudyLevels = {
   e2: {
-    id: "e2",
-    code: "E-2",
-    selectorName: "Seaman Apprentice",
     siteTitle: "NJROTC E-2 Study",
     lead: "Prepare for Seaman Apprentice (E-2) advancement.",
     intro: [
@@ -306,9 +291,6 @@ const StudyLevels = {
     finePrint: "Based on the E-2 Seaman Apprentice PARS card (updated 9/25/25). Study-only web version. It has no lock or schedule features."
   },
   e3: {
-    id: "e3",
-    code: "E-3",
-    selectorName: "Seaman",
     siteTitle: "NJROTC E-3 Study",
     lead: "Prepare for Seaman (E-3) advancement.",
     intro: [
@@ -437,7 +419,6 @@ function matchesName(official, typed) {
 /* ---------- App UI ---------- */
 
 function initApp() {
-  const ALL_SCREENS = ["home", "guide", "orders", "chain", "colors"];
   const SCREEN_TITLES = {
     home: "Home",
     guide: "Study Guide",
@@ -456,6 +437,7 @@ function initApp() {
     chain: $("screen-chain"),
     colors: $("screen-colors")
   };
+  const ALL_SCREENS = Object.keys(screens);
   const navButtons = Array.from(document.querySelectorAll(".nav-btn"));
   const levelButtons = Array.from(document.querySelectorAll(".level-btn"));
 
@@ -870,6 +852,10 @@ function initApp() {
   }
 
   function showScreen(name) {
+    const hashName = window.location.hash.replace(/^#/, "");
+    if (hashName && !availableScreens().includes(hashName)) {
+      window.history.replaceState(null, "", "#home");
+    }
     if (!availableScreens().includes(name)) name = "home";
     state.screen = name;
     ALL_SCREENS.forEach((key) => {
