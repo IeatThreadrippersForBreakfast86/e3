@@ -124,7 +124,228 @@ const StudyData = {
       number: 4,
       text: "Lastly, it is lowered slowly to the bottom where it is unhooked and folded."
     }
-  ]
+  ],
+  e2: {
+    sourceNote: "This study guide is an exact copy of the PARS card and may not cover everything or may have more information than that is on the advancement exam. Cadets are still expected to use their CFMs and CRMs for more information and ask other cadets. Updated 9/25/25.",
+    pledge: "I pledge allegiance to the flag of the United States of America and to the republic for which it stands, one nation under God, indivisible, with liberty and justice for all.",
+    classroomRules: [
+      "No cursing/no PDA",
+      "Be respectful to others and their belongings",
+      "Be open to feedback",
+      "Uphold the creed",
+      "Do not talk over others",
+      "Give your best effort",
+      "Right place, right time, right uniform",
+      "Have fun!",
+      "No phones/headphones"
+    ],
+    ranks: [
+      { code: "E-1", name: "Cadet Seaman Recruit" },
+      { code: "E-2", name: "Cadet Seaman Apprentice" },
+      { code: "E-3", name: "Cadet Seaman" },
+      { code: "E-4", name: "Cadet Petty Officer 3rd Class" },
+      { code: "E-5", name: "Cadet Petty Officer 2nd Class" },
+      { code: "E-6", name: "Cadet Petty Officer 1st Class" },
+      { code: "E-7", name: "Cadet Chief Petty Officer" },
+      { code: "E-8", name: "Cadet Senior Chief Petty Officer" },
+      { code: "E-9", name: "Cadet Master Chief Petty Officer" }
+    ],
+    maleUniform: [
+      "Anchor: worn on the left side, 2 inches from the fore crease and 1½ inches from the bottom edge.",
+      "Collar devices: worn 1 7/8 inches from the collar point, centered along the imagery line.",
+      "Nametag: worn on the right side, ¼ inch above the pocket, centered between the pocket tips.",
+      "Ribbons: worn on the left side, ¼ inch above the pocket, centered between the pocket tips."
+    ],
+    femaleUniform: [
+      "Anchor: worn on the left side, 2 inches from the fore crease and 1½ inches from the bottom edge.",
+      "Collar devices: worn 1 7/8 inches from the collar point, centered along the imagery line.",
+      "Ribbons (left side) and nametag (right side): the bottom is placed 6¼ inches down from the intersection of the front seam and shoulder seam, centered over the front seam."
+    ],
+    femaleUniformNote: "If measured right, the nametag and ribbons should sit on the same imaginary line.",
+    drillMovements: [
+      "Fall In (Normal/Close Interval)",
+      "Left Face",
+      "Right Face",
+      "About Face",
+      "About Face",
+      "Parade Rest",
+      "Attention",
+      "Hand Salute",
+      "Ready Two",
+      "Dress Right Dress",
+      "Read Front (Cover)"
+    ],
+    flagFolding: [
+      "To properly fold the flag, begin by holding it waist-high with another person so that its surface is parallel to the ground.",
+      "When the flag is completely folded, only a triangular blue field of stars should be visible."
+    ],
+    generalOrders: [
+      {
+        number: 1,
+        text: "Take charge of this post and all government property in view."
+      },
+      {
+        number: 2,
+        text: "Walk my post in a military manner, keeping always on the alert, and observing everything that takes place within sight or hearing."
+      },
+      {
+        number: 3,
+        text: "Report all violations of orders I am instructed to enforce."
+      }
+    ],
+    chainOfCommand: [
+      {
+        title: "President",
+        abbreviation: "POTUS, Commander in Chief",
+        currentHolder: "Donald John Trump"
+      },
+      {
+        title: "Secretary of Defense",
+        abbreviation: "SECDEF",
+        currentHolder: "Pete Hegseth"
+      },
+      {
+        title: "Secretary of the Navy",
+        abbreviation: "SECNAV",
+        currentHolder: "Hung Cao"
+      },
+      {
+        title: "Chief of Naval Operations",
+        abbreviation: "CNO",
+        currentHolder: "Daryl Caudle"
+      },
+      {
+        title: "Commander, Naval Education and Training Command",
+        abbreviation: "CNETC",
+        currentHolder: "Gregory Huffman"
+      },
+      {
+        title: "Commander, Naval Service Training Command",
+        abbreviation: "CNSTC",
+        currentHolder: "Matthew Pottenburg"
+      },
+      {
+        title: "Area 2 Manager",
+        abbreviation: null,
+        currentHolder: ""
+      },
+      {
+        title: "Senior Naval Science Instructor",
+        abbreviation: "SNSI",
+        currentHolder: "",
+        group: "company"
+      },
+      {
+        title: "Naval Science Instructor",
+        abbreviation: "NSI",
+        currentHolder: "",
+        group: "company"
+      },
+      {
+        title: "Company Commanding Officer",
+        abbreviation: "CO",
+        currentHolder: "",
+        group: "company"
+      },
+      {
+        title: "Company Executive Officer",
+        abbreviation: "XO",
+        currentHolder: "",
+        group: "company"
+      },
+      {
+        title: "Company Senior Chief",
+        abbreviation: "CSC",
+        currentHolder: "",
+        group: "company"
+      }
+    ]
+  }
+};
+
+const StudyLevels = {
+  e2: {
+    id: "e2",
+    code: "E-2",
+    selectorName: "Seaman Apprentice",
+    siteTitle: "NJROTC E-2 Study",
+    lead: "Prepare for Seaman Apprentice (E-2) advancement.",
+    intro: [
+      "Study the Pledge, Classroom Rules, Ranks, Uniforms, Drill, and Flag Folding",
+      "Type General Orders 1–3 from memory",
+      "Learn the current Chain of Command"
+    ],
+    tipsTitle: "Tips for E-2",
+    tips: [
+      "The E-2 guide is an exact copy of the PARS card. Use your CFMs and CRMs for more information.",
+      "General Orders 1–3 must be recited word-for-word.",
+      "Know the full name and title of every person in the Chain of Command.",
+      "Ask your chain for the blank company chain positions."
+    ],
+    topics: [
+      {
+        goto: "guide",
+        icon: "book",
+        title: "Study Guide",
+        desc: "Pledge, Classroom Rules, Ranks, Uniforms, Drill, and Flag Folding."
+      },
+      {
+        goto: "orders",
+        icon: "orders",
+        title: "General Orders",
+        desc: "Type orders 1–3 from memory."
+      },
+      {
+        goto: "chain",
+        icon: "chain",
+        title: "Chain of Command",
+        desc: "Name the current holder of each position."
+      }
+    ],
+    screens: ["home", "guide", "orders", "chain"],
+    finePrint: "Based on the E-2 Seaman Apprentice PARS card (updated 9/25/25). Study-only web version. It has no lock or schedule features."
+  },
+  e3: {
+    id: "e3",
+    code: "E-3",
+    selectorName: "Seaman",
+    siteTitle: "NJROTC E-3 Study",
+    lead: "Prepare for Seaman (E-3) advancement.",
+    intro: [
+      "Type the General Orders from memory",
+      "Learn the current Chain of Command",
+      "Master Colors and Half-Mast procedures"
+    ],
+    tipsTitle: "Tips for E-3",
+    tips: [
+      "General Orders must be recited word-for-word.",
+      "Know the full name and title of every person in the Chain of Command.",
+      "Practice saluting while raising/lowering the Colors.",
+      "Half-Mast: always raise to the peak first, then lower to half."
+    ],
+    topics: [
+      {
+        goto: "orders",
+        icon: "orders",
+        title: "General Orders",
+        desc: "Type all six orders from memory."
+      },
+      {
+        goto: "chain",
+        icon: "chain",
+        title: "Chain of Command",
+        desc: "Name the current holder of each position."
+      },
+      {
+        goto: "colors",
+        icon: "flag",
+        title: "Colors",
+        desc: "Practice Raise, Lower, and Half-Mast steps."
+      }
+    ],
+    screens: ["home", "orders", "chain", "colors"],
+    finePrint: "Study-only web version. It has no lock or schedule features."
+  }
 };
 
 /* ---------- Answer checking (same rules as the Android app) ---------- */
@@ -190,6 +411,16 @@ function sameTokens(a, b) {
   return a.length === b.length && a.every((value, index) => value === b[index]);
 }
 
+function isOrderedSubset(typed, official) {
+  if (typed.length === 0 || typed.length >= official.length) return false;
+  let index = 0;
+  for (const token of official) {
+    if (token === typed[index]) index += 1;
+    if (index === typed.length) return true;
+  }
+  return false;
+}
+
 function matchesName(official, typed) {
   const officialName = nameTokens(official);
   const typedName = nameTokens(typed);
@@ -199,30 +430,34 @@ function matchesName(official, typed) {
   const typedShort = shortName(typedName);
   if (officialShort.length === 0 || typedShort.length === 0) return false;
   if (sameTokens(officialShort, typedShort)) return true;
+  if (typedShort.length >= 2 && isOrderedSubset(typedShort, officialShort)) return true;
   return typedShort.length === 1 && typedShort[0] === officialShort[officialShort.length - 1];
 }
 
 /* ---------- App UI ---------- */
 
 function initApp() {
-  const ORDER_ENUM = ["home", "orders", "chain", "colors"];
+  const ALL_SCREENS = ["home", "guide", "orders", "chain", "colors"];
   const SCREEN_TITLES = {
     home: "Home",
+    guide: "Study Guide",
     orders: "General Orders",
     chain: "Chain of Command",
     colors: "Colors"
   };
+  const LEVEL_STORAGE_KEY = "njrotc-study-level";
 
   const $ = (id) => document.getElementById(id);
 
   const screens = {
     home: $("screen-home"),
+    guide: $("screen-guide"),
     orders: $("screen-orders"),
     chain: $("screen-chain"),
     colors: $("screen-colors")
   };
   const navButtons = Array.from(document.querySelectorAll(".nav-btn"));
-  const gotoButtons = Array.from(document.querySelectorAll("[data-goto]"));
+  const levelButtons = Array.from(document.querySelectorAll(".level-btn"));
 
   function icon(name) {
     return `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-${name}"></use></svg>`;
@@ -247,14 +482,15 @@ function initApp() {
   }
 
   const state = {
+    level: "e3",
     screen: "home",
     orders: {
-      current: pickRandom(StudyData.generalOrders, null),
+      current: null,
       typed: "",
       result: null
     },
     chain: {
-      current: pickRandom(StudyData.chainOfCommand, null),
+      current: null,
       typed: "",
       result: null
     },
@@ -267,26 +503,122 @@ function initApp() {
     }
   };
 
-  /* ---------- Reference lists ---------- */
+  function activeLevel() {
+    return StudyLevels[state.level];
+  }
 
-  $("orders-reference").innerHTML = StudyData.generalOrders
-    .map(
-      (order) =>
-        `<li><span class="ref-num">${order.number}.</span><span>${order.text}</span></li>`
-    )
-    .join("");
+  function loadLevel() {
+    try {
+      const saved = window.localStorage.getItem(LEVEL_STORAGE_KEY);
+      if (saved && StudyLevels[saved]) return saved;
+    } catch (error) {
+      /* Storage can be blocked. Keep the default level. */
+    }
+    return "e3";
+  }
 
-  $("chain-reference").innerHTML = StudyData.chainOfCommand
-    .map((position) => {
-      const abbr = position.abbreviation ? ` (${position.abbreviation})` : "";
-      return `<li><span><span class="chain-ref-title">${position.title}</span>${abbr} → ${position.currentHolder}</span></li>`;
-    })
-    .join("");
+  function saveLevel(levelId) {
+    try {
+      window.localStorage.setItem(LEVEL_STORAGE_KEY, levelId);
+    } catch (error) {
+      /* Ignore storage errors. */
+    }
+  }
+
+  function levelOrders() {
+    return state.level === "e2" ? StudyData.e2.generalOrders : StudyData.generalOrders;
+  }
+
+  function levelChain() {
+    return state.level === "e2" ? StudyData.e2.chainOfCommand : StudyData.chainOfCommand;
+  }
+
+  function quizChain() {
+    const known = levelChain().filter((position) => position.currentHolder);
+    return known.length > 0 ? known : levelChain();
+  }
+
+  /* ---------- Home and guide ---------- */
+
+  function renderHome() {
+    const level = activeLevel();
+    $("home-title").textContent = level.siteTitle;
+    $("home-lead").textContent = level.lead;
+    $("home-lead-list").innerHTML = level.intro
+      .map((item) => `<li>${item}</li>`)
+      .join("");
+    $("home-tips-title").textContent = level.tipsTitle;
+    $("home-tips-list").innerHTML = level.tips
+      .map((tip) => `<li>${tip}</li>`)
+      .join("");
+    $("home-topics").innerHTML = level.topics
+      .map(
+        (topic) =>
+          `<button type="button" class="topic-card" data-goto="${topic.goto}">` +
+          `<span class="topic-icon">${icon(topic.icon)}</span>` +
+          `<span class="topic-text"><span class="topic-title">${topic.title}</span><span class="topic-desc">${topic.desc}</span></span>` +
+          `<svg class="icon topic-chevron" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"></use></svg>` +
+          `</button>`
+      )
+      .join("");
+    $("home-fine-print").textContent = level.finePrint;
+    levelButtons.forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.level === state.level));
+    });
+  }
+
+  function renderGuide() {
+    const e2 = StudyData.e2;
+    $("guide-source").textContent = e2.sourceNote;
+
+    const card = (title, body) =>
+      `<article class="card guide-card"><h2 class="guide-heading">${title}</h2>${body}</article>`;
+    const ordered = (items) =>
+      `<ol class="guide-list">${items.map((item) => `<li>${item}</li>`).join("")}</ol>`;
+    const bullets = (items) =>
+      `<ul class="guide-list bullet-list">${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
+
+    const rankList =
+      `<ul class="rank-list">` +
+      e2.ranks
+        .map(
+          (rank) =>
+            `<li><span class="rank-code">${rank.code}</span><span>${rank.name}</span></li>`
+        )
+        .join("") +
+      `</ul>`;
+
+    $("guide-sections").innerHTML = [
+      card("Pledge of Allegiance", `<p class="guide-text">${e2.pledge}</p>`),
+      card("Classroom Rules", ordered(e2.classroomRules)),
+      card("Cadet Enlisted Ranks", rankList),
+      card("Male Uniform", bullets(e2.maleUniform)),
+      card(
+        "Female Uniform",
+        `${bullets(e2.femaleUniform)}<p class="guide-note">${e2.femaleUniformNote}</p>`
+      ),
+      card(
+        "General Orders to the Sentry (1–3)",
+        ordered(e2.generalOrders.map((order) => order.text))
+      ),
+      card("Drill Movements", ordered(e2.drillMovements)),
+      card("Properly Fold the National Ensign", ordered(e2.flagFolding))
+    ].join("");
+  }
 
   /* ---------- General Orders ---------- */
 
   const ordersInput = $("orders-input");
   const ordersFeedback = $("orders-feedback");
+
+  function renderOrdersReference() {
+    $("orders-reference").innerHTML = levelOrders()
+      .map(
+        (order) =>
+          `<li><span class="ref-num">${order.number}.</span><span>${order.text}</span></li>`
+      )
+      .join("");
+  }
 
   function renderOrdersFeedback() {
     const orderState = state.orders;
@@ -331,7 +663,7 @@ function initApp() {
 
   $("orders-next").addEventListener("click", () => {
     const orderState = state.orders;
-    orderState.current = pickRandom(StudyData.generalOrders, orderState.current);
+    orderState.current = pickRandom(levelOrders(), orderState.current);
     orderState.typed = "";
     orderState.result = null;
     renderOrders();
@@ -341,6 +673,25 @@ function initApp() {
 
   const chainInput = $("chain-input");
   const chainFeedback = $("chain-feedback");
+
+  function renderChainReference() {
+    let companyShown = false;
+    $("chain-reference").innerHTML = levelChain()
+      .map((position) => {
+        let heading = "";
+        if (position.group === "company" && !companyShown) {
+          companyShown = true;
+          heading = `<li class="chain-ref-heading">Company Chain of Command</li>`;
+        }
+        const abbr = position.abbreviation ? ` (${position.abbreviation})` : "";
+        const holder = position.currentHolder
+          ? position.currentHolder
+          : `<span class="chain-ref-blank">________</span>`;
+        return `${heading}<li><span><span class="chain-ref-title">${position.title}</span>${abbr} → ${holder}</span></li>`;
+      })
+      .join("");
+    $("chain-reference-note").hidden = state.level !== "e2";
+  }
 
   function renderChainFeedback() {
     const chainState = state.chain;
@@ -393,7 +744,7 @@ function initApp() {
 
   $("chain-next").addEventListener("click", () => {
     const chainState = state.chain;
-    chainState.current = pickRandom(StudyData.chainOfCommand, chainState.current);
+    chainState.current = pickRandom(quizChain(), chainState.current);
     chainState.typed = "";
     chainState.result = null;
     renderChain();
@@ -507,17 +858,21 @@ function initApp() {
     renderColors();
   });
 
-  /* ---------- Navigation ---------- */
+  /* ---------- Navigation and level selection ---------- */
+
+  function availableScreens() {
+    return activeLevel().screens;
+  }
 
   function currentScreenFromHash() {
     const name = window.location.hash.replace(/^#/, "");
-    return ORDER_ENUM.includes(name) ? name : "home";
+    return availableScreens().includes(name) ? name : "home";
   }
 
   function showScreen(name) {
-    if (!ORDER_ENUM.includes(name)) name = "home";
+    if (!availableScreens().includes(name)) name = "home";
     state.screen = name;
-    ORDER_ENUM.forEach((key) => {
+    ALL_SCREENS.forEach((key) => {
       screens[key].hidden = key !== name;
     });
     navButtons.forEach((button) => {
@@ -527,15 +882,16 @@ function initApp() {
         button.removeAttribute("aria-current");
       }
     });
+    const level = activeLevel();
     document.title =
       name === "home"
-        ? "NJROTC E-3 Study"
-        : `${SCREEN_TITLES[name]} · NJROTC E-3 Study`;
+        ? level.siteTitle
+        : `${SCREEN_TITLES[name]} · ${level.siteTitle}`;
     window.scrollTo(0, 0);
   }
 
   function navigate(name) {
-    if (!ORDER_ENUM.includes(name)) return;
+    if (!availableScreens().includes(name)) return;
     if (window.location.hash === `#${name}`) {
       showScreen(name);
       return;
@@ -543,12 +899,46 @@ function initApp() {
     window.location.hash = name;
   }
 
+  function setLevel(levelId, persist) {
+    if (!StudyLevels[levelId]) return;
+    state.level = levelId;
+    if (persist) saveLevel(levelId);
+
+    const level = activeLevel();
+    navButtons.forEach((button) => {
+      button.hidden = !level.screens.includes(button.dataset.screen);
+    });
+
+    state.orders.current = pickRandom(levelOrders(), null);
+    state.orders.typed = "";
+    state.orders.result = null;
+    state.chain.current = pickRandom(quizChain(), null);
+    state.chain.typed = "";
+    state.chain.result = null;
+
+    renderHome();
+    renderOrdersReference();
+    renderOrders();
+    renderChainReference();
+    renderChain();
+    showScreen(state.screen);
+  }
+
+  levelButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      if (button.dataset.level === state.level) return;
+      setLevel(button.dataset.level, true);
+    });
+  });
+
   navButtons.forEach((button) => {
     button.addEventListener("click", () => navigate(button.dataset.screen));
   });
 
-  gotoButtons.forEach((button) => {
-    button.addEventListener("click", () => navigate(button.dataset.goto));
+  document.addEventListener("click", (event) => {
+    const target = event.target.closest("[data-goto]");
+    if (!target) return;
+    navigate(target.dataset.goto);
   });
 
   window.addEventListener("hashchange", () => {
@@ -557,10 +947,10 @@ function initApp() {
 
   /* ---------- Initial render ---------- */
 
+  renderGuide();
   state.colors.options = buildColorOptions();
-  renderOrders();
-  renderChain();
   renderColors();
+  setLevel(loadLevel(), false);
   showScreen(currentScreenFromHash());
 }
 
@@ -575,6 +965,7 @@ if (typeof document !== "undefined") {
 if (typeof module !== "undefined" && module.exports) {
   module.exports = {
     StudyData,
+    StudyLevels,
     normalize,
     matchesOrder,
     nameTokens,
